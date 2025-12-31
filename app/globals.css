@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom cartoon helpers */
+.bg-cartoon-gradient {
+  background: linear-gradient(
+    135deg,
+    #a0e9ff 0%,
+    #ffd3e2 25%,
+    #fff6a1 50%,
+    #b5ffb7 75%,
+    #cbb8ff 100%
+  );
+  min-height: 100vh;
+}
+
+.speech-bubble {
+  position: relative;
+  border: 3px solid #000;
+  background: #fff;
+  border-radius: 9999px;
+  padding: 0.5rem 1rem;
+  display: inline-block;
+  font-family: 'Comic Neue', cursive;
+}
+.speech-bubble:after {
+  content: "";
+  position: absolute;
+  left: 20px;
+  bottom: -10px;
+  width: 0;
+  height: 0;
+  border: 10px solid transparent;
+  border-top-color: #000;
+  border-bottom: 0;
+  margin-left: -10px;
+}
+
+.cartoon-card {
+  border: 4px solid #ffcc00;
+  border-radius: 1.5rem;
+  box-shadow: 8px 8px 0 #00000022;
+}
